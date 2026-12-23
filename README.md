@@ -303,3 +303,9 @@ Dataset authors are credited above and in the training guide. Dependencies,
 external datasets and pretrained weights retain their own licenses and
 attribution requirements. This repository does not add a license grant for
 third-party assets. Private camera images and credentials are not included.
+
+
+## Contributors
+
+- [Mojtaba Zarreh](https://github.com/MojtabaZarreh)
+- [Farzad](https://github.com/ffarzaddhs)
